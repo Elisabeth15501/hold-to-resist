@@ -127,4 +127,4 @@ the fixes that made the game playable.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
